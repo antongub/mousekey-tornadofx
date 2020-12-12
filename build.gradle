@@ -10,7 +10,7 @@ repositories {
 }
 
 application {
-    mainClassName = "com.antongub.MainKt"
+    mainClassName = "com.antongub.ApplicationKt"
 }
 
 dependencies {
